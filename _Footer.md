@@ -1,1 +1,1 @@
-https//github.com/MameNasir
+https//islam.com
