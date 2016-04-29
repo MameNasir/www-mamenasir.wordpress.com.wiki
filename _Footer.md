@@ -1,1 +1,1 @@
-https//islam.com
+http//islam.com
